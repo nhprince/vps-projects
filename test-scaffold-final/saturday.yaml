@@ -1,0 +1,32 @@
+name: test-scaffold-final
+type: blog
+created: 2026-06-07T05:11:30.409Z
+stack:
+  frontend: nextjs
+  backend: hono-workers
+  database: d1
+  auth: clerk
+cloudflare:
+  account_id: ""
+  pages:
+    project: test-scaffold-final
+    url: https://test-scaffold-final-xxx.pages.dev
+  worker:
+    name: test-scaffold-final
+    url: https://test-scaffold-final.workers.dev
+  d1:
+    database_id: YOUR_D1_DATABASE_ID
+    database_name: test-scaffold-final-db
+  kv:
+    namespace_id: YOUR_KV_NAMESPACE_ID
+github:
+  repo: nhprince/test-scaffold-final
+  branch: main
+secrets: []
+modules:
+  - cms
+  - email
+environments:
+  production:
+    frontend_url: https://test-scaffold-final-xxx.pages.dev
+    backend_url: https://test-scaffold-final.workers.dev

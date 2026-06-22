@@ -1,0 +1,32 @@
+name: test-new-proj
+type: blog
+created: 2026-06-07T05:04:37.018Z
+stack:
+  frontend: nextjs
+  backend: hono-workers
+  database: d1
+  auth: clerk
+cloudflare:
+  account_id: ""
+  pages:
+    project: test-new-proj
+    url: https://test-new-proj-xxx.pages.dev
+  worker:
+    name: test-new-proj
+    url: https://test-new-proj.workers.dev
+  d1:
+    database_id: YOUR_D1_DATABASE_ID
+    database_name: test-new-proj-db
+  kv:
+    namespace_id: YOUR_KV_NAMESPACE_ID
+github:
+  repo: nhprince/test-new-proj
+  branch: main
+secrets: []
+modules:
+  - cms
+  - email
+environments:
+  production:
+    frontend_url: https://test-new-proj-xxx.pages.dev
+    backend_url: https://test-new-proj.workers.dev
